@@ -5,14 +5,6 @@ MultiCreate is a 2D game designed to inspire creativity and exploration. The gam
 
 ### Core Features
 - **Building Modes**: Construct structures with unique blocks, each possessing special abilities.
-- **Environmental Interactions**: Plant trees, gather resources, and interact with animals.
-- **Dynamic Weather and Seasons**: Realistic weather changes and seasonal effects.
-- **Customizable Avatars**: Personalize your character to reflect your style.
-- **Procedural Map Generation**: Explore unique worlds every time you play.
-- **Achievements and Leaderboards**: Track your progress and compete with friends.
-- **Multiplayer Mode**: Collaborate and build with others.
-- **Survival Mechanics**: Manage resources wisely to thrive.
-
 ---
 
 ## History and Origins
